@@ -1,0 +1,6 @@
+{
+  "name": "ChatGPT Mobile India — 24×7 Voice Tutor",
+  "description": "Mobile-first dark-mode interactive prototype and Milestone 3 annotated wireframe board for ChatGPT Mobile India 24×7 Voice Tutor with platform-aware mic gestures, persistent Hindi/Hinglish language lock, Web Speech API voice loop, and interactive blackboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
